@@ -1,4 +1,4 @@
-    FROM jenkins/jenkins:2.95-alpine
+    FROM jenkins/jenkins:2.596-alpine@sha256:f3eb6a5d4b93bd192ad4760a169903098c1109a60daf65062f92b63624e5f92d
     MAINTAINER Jes Struck "mail@jesstruck.dk"
 
     #Install plugins
